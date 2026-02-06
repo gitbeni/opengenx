@@ -6,7 +6,7 @@ const destinations = [
     city: "Rome",
     hotels: "1 Hotel",
     desc: "Constant care and attention to the patients makes good record",
-    img: "/src/assets/Rome.jpg",
+    img: "../../assets/Rome.jpg",
     big: true,
   },
   {
@@ -14,28 +14,28 @@ const destinations = [
     city: "Paris",
     hotels: "1 Hotel",
     desc: "Constant care and attention to the patients makes good record",
-    img: "/src/assets/Paris.jpg",
+    img: "../../assets/Paris.jpg",
   },
   {
     id: 3,
     city: "Dubai",
     hotels: "1 Hotel",
     desc: "Constant care and attention to the patients makes good record",
-    img: "/src/assets/Dubai.jpg",
+    img: "../../assets/Dubai.jpg",
   },
   {
     id: 4,
     city: "New York",
     hotels: "14 Hotels",
     desc: "Constant care and attention to the patients makes good record",
-    img: "/src/assets/NewYork.jpg",
+    img: "../../assets/NewYork.jpg",
   },
   {
     id: 5,
     city: "London",
     hotels: "2 Hotels",
     desc: "Constant care and attention to the patients makes good record",
-    img: "/src/assets/London.jpg",
+    img: "../../assets/London.jpg",
   },
 ];
 
